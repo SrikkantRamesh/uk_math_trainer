@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Adrith's 11+ Prep",
+  title: "Adhrith's 11+ prep",
   description: "Comprehensive Math Exam Prep for Grammar School entrance examples.",
 };
 
@@ -28,6 +28,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <h1 className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-600 to-violet-600">
+          Adhrith's 11+ prep
+        </h1>
         <Providers>{children}</Providers>
       </body>
     </html>

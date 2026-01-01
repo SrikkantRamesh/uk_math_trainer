@@ -10,7 +10,7 @@ export default function Home() {
           <GraduationCap className="text-indigo-600" size={40} />
         </div>
         <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900">
-          Adrith's <span className="text-indigo-600">11+ Prep</span>
+          Adhrith's <span className="text-indigo-600">11+ prep</span>
         </h1>
         <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed">
           Master 11+ Mathematics with our distraction-free practice environment.
